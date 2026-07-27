@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math for kids - Kids Math Arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="game-card" id="gameCard">
+    <!-- Header Controls -->
+    <div class="top-bar">
+      <div class="brand-title">MATH FOR KIDS ⚡</div>
+      <div class="header-actions">
+        <button class="toggle-btn active" id="timerToggle">⏱️ 20s</button>
+        <button class="toggle-btn active" id="soundToggle">🔊 Sound</button>
+      </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+      <div class="stat-card">
+        <div class="stat-label">Total Score</div>
+        <div class="stat-value gold" id="score">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Win Streak</div>
+        <div class="stat-value fire" id="streak">🔥 0</div>
+      </div>
+    </div>
+
+    <!-- Operation Selection -->
+    <div class="operator-chips">
+      <button class="chip-btn active" data-op="+">+</button>
+      <button class="chip-btn" data-op="-">-</button>
+      <button class="chip-btn" data-op="*">×</button>
+      <button class="chip-btn" data-op="/">÷</button>
+      <button class="chip-btn" data-op="random">🎲</button>
+    </div>
+
+    <!-- Problem Arena -->
+    <div class="arena" id="arena">
+      <div class="problem-text" id="problemDisplay">START</div>
+    </div>
+
+    <!-- Timer Countdown Bar -->
+    <div class="timer-container" id="timerContainer">
+      <div class="timer-bar" id="timerBar"></div>
+    </div>
+
+    <!-- Controls -->
+    <div class="input-wrapper">
+      <input type="number" id="answerInput" class="answer-field" placeholder="?" disabled autofocus>
+    </div>
+
+    <button id="btnAction" class="btn-action btn-gen">GENERATE PROBLEM</button>
+
+    <!-- Feedback Message -->
+    <div id="feedback" class="feedback-banner"></div>
+  </div>
+
+</body>
+</html>
